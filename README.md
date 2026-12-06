@@ -40,6 +40,7 @@ admin.site.register(zepto,zeptoAdmin)
 ```
 # OUTPUT
 ![alt text](<Screenshot (10).png>)
-![alt text](<Screenshot 2026-12-06 221357.png>)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b0b16d2e-3507-47a1-9a7b-18d500c2ce07" />
+
 # RESULT
 Thus the program for creating a database using ORM hass been executed successfully
